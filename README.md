@@ -52,7 +52,7 @@
 매일 정성스레 심은 작은 잔디가 모여 하나의 풍경이 됩니다.
 
 <!-- CONTRIBUTIONS:START -->
-<p align="center"><img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="hyunbest의 실제 GitHub 기여 기록으로 생성한 3D 잔디" /></p>
+<p align="center"><img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="hyunbest의 실제 GitHub 기여 기록으로 생성한 3D 잔디" /></p>
 <!-- CONTRIBUTIONS:END -->
 
 <br />
